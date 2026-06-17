@@ -4,7 +4,7 @@
 **Tools**: Power BI, DAX, Data Visualization
 
 ### Dashboard
-![Revenue Dashboard May 2026](revenue-dashboard-may2026.png)
+![Revenue Dashboard May 2026]
 
 ### Key Insights
 1. **Total Revenue**: ₦3M revenue generated in May 2026 with ₦932K profit = 31% profit margin.
